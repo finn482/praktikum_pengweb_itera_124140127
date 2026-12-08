@@ -200,15 +200,25 @@ Frontend React bonus tidak dibuat pada project ini; tugas ini berfokus pada back
 
 ## Screenshot Bukti
 
-Belum ada screenshot pengujian aktual di folder project. Setelah menjalankan API dan test, simpan screenshot sendiri di `screenshots/`, lalu ganti placeholder berikut:
+Screenshot hasil pengujian disimpan di folder `Screenshots/`. Nama file dibuat berdasarkan urutan waktu pengambilan supaya mudah dicocokkan dengan output terminal yang saya jalankan. Saya tidak menambahkan screenshot buatan; semua gambar di bawah berasal dari proses pengujian project.
 
-- `screenshots/01-pytest.png` — terminal menampilkan hasil `6 passed`.
-- `screenshots/02-get-categories-products.png` — respons GET kategori dan produk.
-- `screenshots/03-post-product.png` — respons POST produk dengan status 201.
-- `screenshots/04-validation-error.png` — contoh input tidak valid dengan status 400.
-- `screenshots/05-alembic-postgres.png` — output upgrade Alembic dan hasil data di PostgreSQL.
+### Bukti terminal 1
 
-<!-- Contoh setelah file screenshot tersedia: ![Hasil pytest](screenshots/01-pytest.png) -->
+![Bukti terminal 1](Screenshots/01-bukti-terminal-212704.png)
+
+### Bukti terminal 2
+
+![Bukti terminal 2](Screenshots/02-bukti-terminal-214049.png)
+
+### Bukti terminal 3
+
+![Bukti terminal 3](Screenshots/03-bukti-terminal-214230.png)
+
+### Bukti terminal 4
+
+![Bukti terminal 4](Screenshots/04-bukti-terminal-214244.png)
+
+Screenshot tambahan yang masih disarankan untuk laporan lengkap adalah hasil `pytest -q`, output migrasi/seeding, POST produk dengan status 201, dan validasi input dengan status 400 jika belum terlihat pada empat gambar di atas.
 
 ## File yang Tidak Diunggah
 
